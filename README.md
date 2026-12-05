@@ -28,7 +28,11 @@
                 Delve into my world of technology and innovation. Discover my latest projects, contributions, and the journey of my continuous learning and exploration.
             </p>
             <p>
+<<<<<<< HEAD
                 🎓 B.Sc. in Electrical & Computer Engineering, <b>RUET</b><br>
+=======
+                🎓 B.Sc. in Electrical & Computer Engineering, <b>RUET</b> (completed July 2026)<br>
+>>>>>>> 80b9f09 (almost done updating)
                 🔬 Research in <b>multimodal AI</b> & <b>crisis informatics</b><br>
                 📱 Android Developer at <b>Brittoo</b><br>
                 🌍 Based in <b>Bangladesh</b>
@@ -157,7 +161,11 @@ Beyond code, I'm driven by a mission to build technology that empowers people an
 | **Jan 2026 – Present** | **Android Developer**, Brittoo.xyz | React Native (Expo) app: rental, purchasing, auth and marketplace features, REST APIs, state management |
 | **Jan – Jul 2025** | **Software Developer Intern**, Psync LLC (Raleigh, USA) | FastAPI endpoints, Astro.js + Alpine.js frontend, reCAPTCHA verification |
 | **Mar 2025** | **Industrial Attachment**, ATC Tech Ltd. (Rajshahi) | YOLO12 vehicle speed detection: tracking, counting, overspeed alerts |
+<<<<<<< HEAD
 | **Ongoing** | **Development Hub Lead**, RUET ECE Club | Leading technical development initiatives for the department |
+=======
+| **Past** | **Former Development Hub Lead**, RUET ECE Club | Led technical development initiatives for the department |
+>>>>>>> 80b9f09 (almost done updating)
 
 <br>
 
@@ -187,6 +195,17 @@ Beyond code, I'm driven by a mission to build technology that empowers people an
 
 <br>
 
+<<<<<<< HEAD
+=======
+## 📊 Top Languages
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/NabilaFerdousPrapty/NabilaFerdousPrapty/main/images/languages.svg" alt="Top languages by percentage" width="495">
+</p>
+
+<br>
+
+>>>>>>> 80b9f09 (almost done updating)
 ## 📫 Contact Me on Social Media
 
 <p align="center">
@@ -223,4 +242,8 @@ I'm always open to collaborating on exciting projects and embracing new challeng
 
 Feel free to explore my repositories and reach out if you'd like to collaborate. Happy coding! 🚀
 
+<<<<<<< HEAD
 </div>
+=======
+</div>
+>>>>>>> 80b9f09 (almost done updating)
