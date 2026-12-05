@@ -1,0 +1,34 @@
+name: Update language stats
+
+on:
+  schedule:
+    - cron: "0 3 * * *"        # every day at 03:00 UTC
+  workflow_dispatch:            # lets you run it by hand from the Actions tab
+  push:
+    paths:
+      - "scripts/update_languages.py"
+      - ".github/workflows/languages.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  languages:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Generate images/languages.svg
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_USER: NabilaFerdousPrapty
+          # EXCLUDE_LANGS: "Jupyter Notebook,HTML"   # uncomment to hide languages
+        run: python scripts/update_languages.py
+      - name: Commit if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add images/languages.svg
+          git diff --cached --quiet || (git commit -m "chore: update language stats" && git push)

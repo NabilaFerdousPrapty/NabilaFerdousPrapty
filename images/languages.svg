@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="95" viewBox="0 0 495 95" role="img" aria-label="Top languages">
+<rect x="0.5" y="0.5" width="494" height="94" rx="10" fill="#0d1117" stroke="#30363d"/>
+<text x="25" y="35" fill="#e6edf3" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="18" font-weight="700">Top Languages</text>
+<text x="25" y="70" fill="#8b949e" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="13">Language stats appear after the first workflow run.</text>
+</svg>
