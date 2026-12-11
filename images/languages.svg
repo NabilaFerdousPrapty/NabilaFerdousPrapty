@@ -2,12 +2,12 @@
 <rect x="0.5" y="0.5" width="494" height="229" rx="10" fill="#0d1117" stroke="#30363d"/>
 <text x="25" y="35" fill="#e6edf3" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="18" font-weight="700">Top Languages</text>
 <clipPath id="c"><rect x="25" y="52" width="445" height="10" rx="5"/></clipPath><g clip-path="url(#c)">
-<rect x="25.00" y="52" width="389.72" height="10" fill="#DA5B0B"/>
-<rect x="414.22" y="52" width="25.51" height="10" fill="#f1e05a"/>
-<rect x="439.23" y="52" width="12.59" height="10" fill="#3178c6"/>
-<rect x="451.32" y="52" width="6.75" height="10" fill="#3D6117"/>
-<rect x="457.57" y="52" width="4.94" height="10" fill="#e34c26"/>
-<rect x="462.01" y="52" width="4.47" height="10" fill="#3572A5"/>
+<rect x="25.00" y="52" width="389.68" height="10" fill="#DA5B0B"/>
+<rect x="414.18" y="52" width="25.51" height="10" fill="#f1e05a"/>
+<rect x="439.19" y="52" width="12.59" height="10" fill="#3178c6"/>
+<rect x="451.28" y="52" width="6.75" height="10" fill="#3D6117"/>
+<rect x="457.53" y="52" width="4.94" height="10" fill="#e34c26"/>
+<rect x="461.97" y="52" width="4.51" height="10" fill="#3572A5"/>
 <rect x="465.98" y="52" width="2.29" height="10" fill="#563d7c"/>
 <rect x="467.78" y="52" width="1.59" height="10" fill="#4F5D95"/>
 <rect x="468.86" y="52" width="1.64" height="10" fill="#8b949e"/>
