@@ -28,7 +28,7 @@
                 Delve into my world of technology and innovation. Discover my latest projects, contributions, and the journey of my continuous learning and exploration.
             </p>
             <p>
-                🎓 B.Sc. in Electrical & Computer Engineering, <b>RUET</b> (completed July 2026)<br>
+                🎓 B.Sc. in Electrical & Computer Engineering, <b>RUET<br>
                 🔬 Research in <b>multimodal AI</b> & <b>crisis informatics</b><br>
                 📱 Android Developer at <b>Brittoo</b><br>
                 🌍 Based in <b>Bangladesh</b>
